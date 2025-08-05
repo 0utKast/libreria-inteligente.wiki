@@ -21,4 +21,5 @@ Para empezar a usar la aplicación, consulta la [Guía de Instalación](Installa
 *   [Charla sobre libros con la IA (RAG)](RAG-Feature)
 *   [Resolución de Problemas y Preguntas Frecuentes](Troubleshooting-FAQ)
 *   [Guía de Desarrollo](Development-Guide)
+*   [Adaptación para Dispositivos Móviles](Mobile_Adaptation)
 *   [Licencia](License)
